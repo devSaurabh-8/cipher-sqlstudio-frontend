@@ -1,4 +1,4 @@
-```md
+
 # 📘 CipherSQLStudio – Frontend (CipherSchools Assignment)
 
 This is the frontend for **CipherSQLStudio**, a browser-based SQL learning platform where users can practice SQL queries against pre-configured assignments and view results in real time.
