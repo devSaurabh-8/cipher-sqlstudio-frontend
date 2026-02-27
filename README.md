@@ -3,6 +3,9 @@
 
 This is the frontend for **CipherSQLStudio**, a browser-based SQL learning platform where users can practice SQL queries against pre-configured assignments and view results in real time.
 
+## 🔗 **Backend Repository:**  
+https://github.com/devSaurabh-8/cipher-sqlstudio-backend
+
 The frontend focuses on:
 - Displaying SQL assignment questions
 - Allowing users to write and execute SQL queries
